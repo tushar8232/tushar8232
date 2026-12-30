@@ -18,6 +18,8 @@
 
 ## About me
 
+**Sophomore at YCCE ’29**
+
 I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantrao Chavan College of Engineering (YCCE), Nagpur**.
 
 - 🤝 Open to collaborations on meaningful software projects.
