@@ -28,6 +28,13 @@ I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantra
 
 ---
 
+## Experience & achievements
+
+- 🏅 **First Runner-Up — IIIT The Lost Pathway**
+- 🔬 **Winter Research Intern — VNIT Nagpur**
+
+---
+
 ## Tech stack & tools
 
 <p align="center">
@@ -96,9 +103,24 @@ I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantra
   <a href="https://github.com/tushar8232">
     <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/">
+  <a href="https://www.instagram.com/tushar_r27/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.linkedin.com/in/tushar-r-973003219/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+  <a href="mailto:tusharrahangadle@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="tel:+918624830263">
+    <img src="https://img.shields.io/badge/Phone-16A34A?style=for-the-badge&logo=phone&logoColor=white" alt="Phone" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.instagram.com/tushar_r27/">Instagram: @tushar_r27</a> ·
+  <a href="mailto:tusharrahangadle@gmail.com">tusharrahangadle@gmail.com</a> ·
+  <a href="tel:+918624830263">+91 86248 30263</a>
 </p>
 
 <div align="center">
