@@ -128,12 +128,20 @@ I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantra
   <a href="tel:+918624830263">
     <img src="https://img.shields.io/badge/Phone-16A34A?style=for-the-badge&logo=phone&logoColor=white" alt="Phone" />
   </a>
+  <a href="https://wa.me/918624830263">
+    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" />
+  </a>
+  <a href="https://twitter.com/tushar54791">
+    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" alt="Twitter / X" />
+  </a>
 </p>
 
 <p align="center">
   <a href="https://www.instagram.com/tushar_r27/">Instagram: @tushar_r27</a> ·
   <a href="mailto:tusharrahangadle@gmail.com">tusharrahangadle@gmail.com</a> ·
-  <a href="tel:+918624830263">+91 86248 30263</a>
+  <a href="tel:+918624830263">+91 86248 30263</a> ·
+  <a href="https://wa.me/918624830263">WhatsApp</a> ·
+  <a href="https://twitter.com/tushar54791">@tushar54791 on X</a>
 </p>
 
 <div align="center">
