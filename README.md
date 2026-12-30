@@ -30,8 +30,8 @@ I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantra
 
 ## Experience & achievements
 
-- 🏅 **First Runner-Up — IIIT The Lost Pathway**
-- 🔬 **Winter Research Intern — VNIT Nagpur**
+- 🏅 **First Runner-Up — IIIT The Lost Pathway (2026)**
+- 🔬 **Winter Research Intern — VNIT Nagpur (Dec 2026 – Present)**
 
 ---
 
