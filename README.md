@@ -20,11 +20,9 @@
 
 I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantrao Chavan College of Engineering (YCCE), Nagpur**.
 
-- 🎓 Sophomore · Class of 2029
-- 💻 Exploring software engineering through hands-on projects.
-- 🧩 Interested in backend development, machine learning, computer vision, and open source.
-- 🌱 Currently strengthening Python, Java, databases, and core software engineering fundamentals.
-- 🤝 Open to learning with others, contributing to projects, and meaningful collaborations.
+- 🤝 Open to collaborations on meaningful software projects.
+- 💼 Open to internship opportunities in software engineering and related fields.
+- 🔬 Open to research opportunities and working with research teams.
 
 ---
 
