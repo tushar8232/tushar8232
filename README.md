@@ -1,16 +1,108 @@
-## Hi there 👋
+<!-- ===================== ANIMATED HEADER ===================== -->
+<div align="center">
 
-<!--
-**tushar8232/tushar8232** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:2563EB&height=210&section=header&text=Tushar%20Rahangdale&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Software%20Engineering%20%7C%20Backend%20%7C%20Machine%20Learning&descAlignY=58&descSize=16&animation=fadeIn" width="100%" alt="Animated blue and violet profile banner" />
 
-Here are some ideas to get you started:
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Design+%40+YCCE;Building+projects+and+learning+by+doing;Interested+in+Backend%2C+ML+%26+Open+Source" alt="Typing animation introducing Tushar" />
+</a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=tushar8232&style=flat-square&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/tushar8232?style=flat-square&color=7c3aed&label=Followers" alt="GitHub followers" />
+</p>
+
+</div>
+
+---
+
+## About me
+
+I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantrao Chavan College of Engineering (YCCE), Nagpur**.
+
+- 🎓 Sophomore · Class of 2029
+- 💻 Exploring software engineering through hands-on projects.
+- 🧩 Interested in backend development, machine learning, computer vision, and open source.
+- 🌱 Currently strengthening Python, Java, databases, and core software engineering fundamentals.
+- 🤝 Open to learning with others, contributing to projects, and meaningful collaborations.
+
+---
+
+## Tech stack & tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,postgres,docker,git,github,linux,opencv&perline=6" alt="Technology icons for Python, Java, JavaScript, HTML, CSS, PostgreSQL, Docker, Git, GitHub, Linux and OpenCV" />
+</p>
+
+<p align="center">
+  <sub>Tools and technologies I've used or am actively learning — not a claim of expert-level proficiency.</sub>
+</p>
+
+---
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tushar8232/exoplanet-habitability-explorer">🪐 Exoplanet Habitability Explorer</a></h3>
+      <p>An ML project exploring exoplanet habitability using NASA data, with a Streamlit dashboard and model evaluation.</p>
+      <p><sub>Python · Machine Learning · Streamlit · Data Analysis</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tushar8232/HookRelay">🔁 HookRelay</a></h3>
+      <p>A backend-focused webhook relay project, developed while learning API workflows, persistence, and containerized development.</p>
+      <p><sub>Backend · PostgreSQL · Docker</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tushar8232/Micromouse-Autonomous-Maze-Solver-bot-">🤖 Micromouse Autonomous Maze Solver</a></h3>
+      <p>A robotics project focused on autonomous maze-solving concepts and navigation.</p>
+      <p><sub>Robotics · Algorithms · Problem Solving</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/tushar8232/ngo-relief-inventory-portal">📦 NGO Relief Inventory Portal</a></h3>
+      <p>A project for managing relief inventory and supporting coordination of resources.</p>
+      <p><sub>Web Development · Software Engineering</sub></p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=tushar8232&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&include_all_commits=true" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tushar8232&layout=compact&hide_border=true&theme=tokyonight" alt="Most used programming languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=tushar8232&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+### Contribution graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/tushar8232/tushar8232/output/github-contribution-grid-snake.svg" alt="Animated contribution graph snake" />
+</div>
+
+---
+
+## Let's connect
+
+<p align="center">
+  <a href="https://github.com/tushar8232">
+    <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+<div align="center">
+  <i>“Learn by building. Improve by iterating.”</i>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0F172A&height=100&section=footer" width="100%" alt="Decorative animated footer" />
+</div>
