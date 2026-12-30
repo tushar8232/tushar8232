@@ -38,12 +38,25 @@ I'm **Tushar Rahangdale**, a Computer Science and Design student at **Yeshwantra
 ## Tech stack & tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,postgres,docker,git,github,linux,opencv&perline=6" alt="Technology icons for Python, Java, JavaScript, HTML, CSS, PostgreSQL, Docker, Git, GitHub, Linux and OpenCV" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,postgres,docker,git,github,linux,opencv,arduino&perline=6" alt="Technology icons for Python, Java, JavaScript, HTML, CSS, PostgreSQL, Docker, Git, GitHub, Linux and OpenCV" />
 </p>
 
 <p align="center">
   <sub>Tools and technologies I've used or am actively learning — not a claim of expert-level proficiency.</sub>
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-Microcontroller-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+</p>
+
+---
+
+## CS Core Subjects
+
+- **OOPS** — Object-Oriented Programming
+- **CAO** — Computer Architecture and Organization
+- **CN** — Computer Networks
+- **DS** — Data Structures
 
 ---
 
